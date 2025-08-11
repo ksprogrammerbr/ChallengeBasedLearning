@@ -65,6 +65,6 @@ O menu principal oferece as seguintes opções:
 5.  **Listar livros em um determinado idioma:** Exibe os livros registrados em um idioma específico (ex: en, pt, es, fr).
 6.  **Sair:** Encerra a aplicação.
 
-## Autor
+## Autora
 
-Karina Araújo
+Desenvolvido por Karina Araújo
